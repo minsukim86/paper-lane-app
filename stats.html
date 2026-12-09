@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex,nofollow" />
+<title>세이프론 유입 현황</title>
+<style>
+  body{font-family:system-ui,sans-serif;background:#0b1226;color:#e8eefc;margin:0;padding:24px}
+  h1{font-size:20px;margin:0 0 8px}
+  p{color:#9fb0d4;font-size:13px;margin:0 0 20px;line-height:1.5}
+  .grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin-bottom:20px}
+  .card{background:#121a33;border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:16px}
+  .card b{display:block;font-size:28px;letter-spacing:-.03em}
+  .card span{font-size:12px;color:#8794b0}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid rgba(255,255,255,.06)}
+  th{color:#8794b0;font-weight:600}
+  button{background:#4f7cff;color:#fff;border:0;border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer}
+  .warn{background:#2a1f0a;border:1px solid #5c4a1e;color:#ffd59a;padding:12px 14px;border-radius:12px;font-size:13px;margin-bottom:16px;line-height:1.55}
+</style>
+</head>
+<body>
+  <h1>세이프론 유입 현황</h1>
+  <p>자체 트래커 실시간 집계 · 정확한 광고 성과는 GA4 / Meta / Vercel Analytics를 확인하세요.</p>
+  <div class="warn">
+    이 숫자는 서버 인스턴스가 바뀌면 초기화될 수 있습니다.<br/>
+    광고 클릭·전환의 <b>정식 누적 수치</b>는 GA4 측정 ID · Meta 픽셀 ID를 넣은 뒤 각 대시보드에서 보세요.
+  </div>
+  <button type="button" id="refresh">새로고침</button>
+  <div class="grid" id="cards" style="margin-top:16px"></div>
+  <div class="card">
+    <h2 style="font-size:14px;margin:0 0 10px">경로별</h2>
+    <table><thead><tr><th>path</th><th>횟수</th></tr></thead><tbody id="byPath"></tbody></table>
+  </div>
+  <div class="card" style="margin-top:12px">
+    <h2 style="font-size:14px;margin:0 0 10px">이벤트별</h2>
+    <table><thead><tr><th>event</th><th>횟수</th></tr></thead><tbody id="byEvent"></tbody></table>
+  </div>
+  <div class="card" style="margin-top:12px">
+    <h2 style="font-size:14px;margin:0 0 10px">UTM별</h2>
+    <table><thead><tr><th>source/campaign</th><th>횟수</th></tr></thead><tbody id="byUtm"></tbody></table>
+  </div>
+<script>
+async function load(){
+  const r = await fetch('/api/track');
+  const d = await r.json();
+  document.getElementById('cards').innerHTML = `
+    <div class="card"><b>${d.total||0}</b><span>총 히트</span></div>
+    <div class="card"><b>${(d.byEvent&&d.byEvent.page_view)||0}</b><span>페이지뷰</span></div>
+    <div class="card"><b>${(d.byEvent&&d.byEvent.generate_lead)||0}</b><span>신청 전환</span></div>
+    <div class="card"><b>${((d.byEvent&&d.byEvent.click_kakao)||0)+((d.byEvent&&d.byEvent.click_telegram)||0)}</b><span>문의 클릭</span></div>`;
+  const fill = (id, obj) => {
+    const tb = document.getElementById(id);
+    const rows = Object.entries(obj||{}).sort((a,b)=>b[1]-a[1]);
+    tb.innerHTML = rows.length ? rows.map(([k,v])=>`<tr><td>${k}</td><td>${v}</td></tr>`).join('') : '<tr><td colspan="2">데이터 없음</td></tr>';
+  };
+  fill('byPath', d.byPath);
+  fill('byEvent', d.byEvent);
+  fill('byUtm', d.byUtm);
+}
+document.getElementById('refresh').onclick = load;
+load();
+setInterval(load, 15000);
+</script>
+</body>
+</html>

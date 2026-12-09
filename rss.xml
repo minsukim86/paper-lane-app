@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>세이프론 금융안내센터</title>
+    <link>https://saferon-loan.vercel.app/</link>
+    <description>은행 부결·DSR 초과 긴급 돌파구. 지자체 정식 등록 금융사 공식 비대면 한도 조회 창구.</description>
+    <language>ko-KR</language>
+    <copyright>© 세이프론 금융안내센터</copyright>
+    <lastBuildDate>Mon, 23 Nov 2026 00:00:00 +0900</lastBuildDate>
+    <atom:link href="https://saferon-loan.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
+    <generator>Saferon Landing</generator>
+    <image>
+      <url>https://saferon-loan.vercel.app/icon-512.png</url>
+      <title>세이프론 금융안내센터</title>
+      <link>https://saferon-loan.vercel.app/</link>
+    </image>
+
+    <item>
+      <title>은행에서 거절당했다고 끝이 아닙니다 — 비대면 한도 조회 공식 창구</title>
+      <link>https://saferon-loan.vercel.app/</link>
+      <guid isPermaLink="true">https://saferon-loan.vercel.app/</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
+      <dc:creator>세이프론 금융안내센터</dc:creator>
+      <category>금융</category>
+      <category>대출</category>
+      <description><![CDATA[
+        은행 부결·DSR 초과로 거절당하셨나요? 지자체 정식 등록 금융사 공식 채널에서
+        1분 안에 비대면 가능 한도를 확인하세요. 법정 최고금리(연 20%) 준수,
+        불법 중개수수료·선입금 0원. 1·2금융권 부결자 전문 정밀 조회.
+      ]]></description>
+    </item>
+  </channel>
+</rss>

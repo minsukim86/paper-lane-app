@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /stats
+Disallow: /stats.html
+
+# Honor malicious scraper disallow
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+Sitemap: https://saferon-loan.vercel.app/sitemap.xml
+Sitemap: https://saferon-loan.vercel.app/rss.xml

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060b1a"/>
+      <stop offset="0.6" stop-color="#0a1230"/>
+      <stop offset="1" stop-color="#132d6b"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.85" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#4f7cff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#4f7cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.1" cy="0.8" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c6ff5a"/>
+      <stop offset="0.6" stop-color="#9fe8ff"/>
+      <stop offset="1" stop-color="#c6b5ff"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6a8dff"/>
+      <stop offset="1" stop-color="#2a53d8"/>
+    </linearGradient>
+    <pattern id="grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+
+  <!-- brand mark + name (top-left) -->
+  <g transform="translate(70,60)">
+    <rect width="54" height="54" rx="13" fill="url(#mark)"/>
+    <path d="M38 20c-1.1-2.6-4.3-4.2-8.5-4.2-5 0-8.5 2.5-8.5 6.3 0 3.3 2.6 5.1 7.2 6.2l3.8.8c2.5.6 3.8 1.3 3.8 2.8 0 1.7-1.7 2.7-4.3 2.7-2.9 0-4.9-1.1-5.6-3.4L21 32.5c1 4.2 5.1 7 10.8 7 5.7 0 9.5-2.6 9.5-6.6 0-3.5-2.4-5.3-7.3-6.3l-3.8-.8c-2.4-.5-3.7-1.3-3.7-2.6 0-1.5 1.6-2.5 4.1-2.5 2.5 0 4.1.8 4.8 2.5L38 20z" fill="#fff"/>
+    <text x="72" y="36" font-family="Pretendard,Inter,system-ui,sans-serif" font-size="26" font-weight="800" fill="#ffffff" letter-spacing="-0.8">세이프론 금융안내센터</text>
+    <text x="72" y="56" font-family="Pretendard,Inter,system-ui,sans-serif" font-size="15" font-weight="500" fill="#8794b0" letter-spacing="0.5">SafeRon Official Loan Channel</text>
+  </g>
+
+  <!-- status pill -->
+  <g transform="translate(70,180)">
+    <rect width="320" height="42" rx="21" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/>
+    <circle cx="25" cy="21" r="5" fill="#ff5e5e"/>
+    <text x="42" y="27" font-family="Pretendard,Inter,sans-serif" font-size="14" font-weight="700" fill="#d0dbf5" letter-spacing="-0.3">은행권 부결 · DSR 초과 긴급 돌파구</text>
+  </g>
+
+  <!-- main headline -->
+  <text x="70" y="300" font-family="Pretendard,Inter,sans-serif" font-size="68" font-weight="900" fill="#ffffff" letter-spacing="-2.5">은행에서 거절당했다고</text>
+  <text x="70" y="380" font-family="Pretendard,Inter,sans-serif" font-size="68" font-weight="900" fill="url(#accent)" letter-spacing="-2.5">끝이 아닙니다.</text>
+
+  <!-- subtitle -->
+  <text x="70" y="430" font-family="Pretendard,Inter,sans-serif" font-size="22" font-weight="500" fill="#b9c5e3" letter-spacing="-0.6">1·2금융권 부결 / 한도 초과자 비대면 정밀 조회 · 1분 즉시 확인</text>
+
+  <!-- bottom check chips -->
+  <g transform="translate(70,490)">
+    <!-- chip 1 -->
+    <g>
+      <rect width="300" height="54" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
+      <circle cx="28" cy="27" r="13" fill="#5de399"/>
+      <path d="M22 27 L26 31 L34 23" stroke="#042116" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="50" y="33" font-family="Pretendard,Inter,sans-serif" font-size="15" font-weight="600" fill="#dfe6f7">지자체 정식 등록 금융사</text>
+    </g>
+    <!-- chip 2 -->
+    <g transform="translate(320,0)">
+      <rect width="300" height="54" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
+      <circle cx="28" cy="27" r="13" fill="#5de399"/>
+      <path d="M22 27 L26 31 L34 23" stroke="#042116" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="50" y="33" font-family="Pretendard,Inter,sans-serif" font-size="15" font-weight="600" fill="#dfe6f7">법정 최고금리 연 20%</text>
+    </g>
+    <!-- chip 3 -->
+    <g transform="translate(640,0)">
+      <rect width="300" height="54" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
+      <circle cx="28" cy="27" r="13" fill="#5de399"/>
+      <path d="M22 27 L26 31 L34 23" stroke="#042116" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="50" y="33" font-family="Pretendard,Inter,sans-serif" font-size="15" font-weight="600" fill="#dfe6f7">선입금·수수료 0원</text>
+    </g>
+  </g>
+
+  <!-- CTA (bottom-right) -->
+  <g transform="translate(900,180)">
+    <rect width="240" height="240" rx="36" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/>
+    <text x="120" y="80" text-anchor="middle" font-family="Pretendard,Inter,sans-serif" font-size="14" font-weight="700" fill="#8794b0" letter-spacing="2">LIMIT CHECK</text>
+    <text x="120" y="140" text-anchor="middle" font-family="Pretendard,Inter,sans-serif" font-size="56" font-weight="900" fill="url(#accent)" letter-spacing="-2">1분</text>
+    <text x="120" y="180" text-anchor="middle" font-family="Pretendard,Inter,sans-serif" font-size="18" font-weight="600" fill="#dfe6f7">비대면 즉시 조회</text>
+    <rect x="30" y="195" width="180" height="2" fill="rgba(255,255,255,0.1)"/>
+    <text x="120" y="222" text-anchor="middle" font-family="Pretendard,Inter,sans-serif" font-size="13" font-weight="500" fill="#8794b0">무료 · 신용점수 영향 없음</text>
+  </g>
+</svg>

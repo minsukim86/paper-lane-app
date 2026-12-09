@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://saferon-loan.vercel.app/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://saferon-loan.vercel.app/og-image.jpg</image:loc>
+      <image:title>세이프론 금융안내센터 — 은행 부결·DSR 초과 긴급 돌파구</image:title>
+    </image:image>
+  </url>
+</urlset>
